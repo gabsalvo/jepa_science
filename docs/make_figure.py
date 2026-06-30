@@ -12,7 +12,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import torch
 
-from sigreg import SIGReg
+from jepa_science import SIGReg
 
 torch.manual_seed(0)
 D = 8

@@ -1,7 +1,7 @@
 """LeJEPA-lite: a minimal, heavily-commented LeJEPA trainer on CIFAR-10.
 
 This is a teaching-oriented, single-file instantiation of LeJEPA
-(Balestriero & LeCun, arXiv:2511.08544) built on the standalone ``sigreg``
+(Balestriero & LeCun, arXiv:2511.08544) built on the standalone ``jepa_science``
 package. It deliberately mirrors the structure of the paper's ~50-line recipe:
 
     total embedding loss  =  lambda * SIGReg(views)  +  (1 - lambda) * prediction
@@ -31,7 +31,7 @@ import torch.nn as nn
 import torch.nn.functional as F
 from torch.utils.data import DataLoader, Dataset
 
-from sigreg import SIGReg
+from jepa_science import SIGReg
 
 # ---------------------------------------------------------------------------- #
 # Config
@@ -257,7 +257,7 @@ def save_plots(hist: History, out_dir: str) -> Optional[str]:
         matplotlib.use("Agg")
         import matplotlib.pyplot as plt
     except ImportError:
-        print("matplotlib not installed; skipping plots (pip install 'sigreg[demo]').")
+        print("matplotlib not installed; skipping plots (pip install 'jepa-science[demo]').")
         return None
 
     os.makedirs(out_dir, exist_ok=True)

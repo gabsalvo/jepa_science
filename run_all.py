@@ -32,7 +32,7 @@ def banner(msg: str) -> None:
 
 def correctness_snapshot() -> None:
     banner("1/3  CORRECTNESS (live)")
-    from sigreg import sigreg_loss
+    from jepa_science import sigreg_loss
 
     # Reproduce the pinned, hand-verified golden (SPEC.md 6.2).
     g = torch.Generator().manual_seed(1234)

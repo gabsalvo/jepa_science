@@ -3,14 +3,14 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "sigreg"
+name = "jepa-science"
 version = "0.1.0"
 description = "Sketched Isotropic Gaussian Regularization (SIGReg) from LeJEPA — a clean, standalone PyTorch primitive."
 readme = "README.md"
 requires-python = ">=3.9"
 license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE"]
-authors = [{ name = "sigreg contributors" }]
+authors = [{ name = "jepa_science contributors" }]
 keywords = [
     "self-supervised-learning",
     "jepa",
@@ -44,7 +44,7 @@ demo = ["torchvision>=0.15", "matplotlib>=3.6"]
 dev = ["pytest>=7.0", "scipy>=1.10"]
 
 [tool.hatch.build.targets.wheel]
-packages = ["sigreg"]
+packages = ["jepa_science", "lejepa_lite"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

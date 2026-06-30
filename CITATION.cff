@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: >-
   This package implements the SIGReg method from the LeJEPA paper. If you use it,
   please cite the paper below (and, optionally, this software implementation).
-title: "sigreg: a standalone PyTorch implementation of SIGReg (LeJEPA)"
+title: "jepa_science: a standalone PyTorch implementation of SIGReg (LeJEPA)"
 type: software
 license: Apache-2.0
 repository-code: "https://github.com/gabsalvo/jepa_science"

@@ -17,8 +17,8 @@ import numpy as np
 import pytest
 import torch
 
-from sigreg import SIGReg, epps_pulley_quadrature, sigreg_loss
-from sigreg.sigreg import _slice_statistics
+from jepa_science import SIGReg, epps_pulley_quadrature, sigreg_loss
+from jepa_science.sigreg import _slice_statistics
 
 from ._oracle import epps_pulley_oracle
 

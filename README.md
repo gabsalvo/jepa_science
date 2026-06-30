@@ -1,4 +1,4 @@
-# sigreg
+# jepa_science
 
 **A clean, standalone PyTorch implementation of SIGReg** — the *Sketched Isotropic
 Gaussian Regularization* loss from LeJEPA ([Balestriero & LeCun, 2025,
@@ -53,8 +53,8 @@ with a **runnable, readable demo** so you can watch embeddings Gaussianize.
 ## Install
 
 ```bash
-pip install sigreg                 # the primitive (torch + numpy)
-pip install "sigreg[demo]"         # + torchvision & matplotlib for the CIFAR-10 demo
+pip install jepa-science            # the primitive (torch + numpy)
+pip install "jepa-science[demo]"    # + torchvision & matplotlib for the CIFAR-10 demo
 ```
 
 From source:
@@ -68,7 +68,7 @@ pip install -e ".[demo,dev]"
 
 ```python
 import torch
-from sigreg import sigreg_loss, SIGReg
+from jepa_science import sigreg_loss, SIGReg
 
 z = torch.randn(256, 64, requires_grad=True)   # (batch, embedding_dim)
 

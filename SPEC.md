@@ -121,16 +121,16 @@ L_LeJEPA = λ · SIGReg({z})  +  (1 − λ) · L_pred
 - `λ` is described as LeJEPA's **single hyperparameter**. The other knobs (`K` slices, `K_knots`,
   `t_max`) are presented as robust constants, not things you tune per dataset.
 
-**Design decision (`/sigreg` package):** `sigreg_loss(...)` / `SIGReg` return **only the
+**Design decision (`/jepa_science` package):** `sigreg_loss(...)` / `SIGReg` return **only the
 SIGReg statistic** (no λ, no prediction loss) — λ and the JEPA term live in `/lejepa_lite`. This keeps
-`/sigreg` a clean standalone primitive with no LeJEPA dependency (see §6.4).
+`/jepa_science` a clean standalone primitive with no LeJEPA dependency (see §6.4).
 
 ---
 
 ## 5. API & numerics
 
 ```python
-# /sigreg
+# /jepa_science
 def sigreg_loss(
     embeddings: Tensor,        # (N, d) or (..., N, d)
     num_slices: int = 1024,
@@ -178,7 +178,7 @@ against the closed-form integrand (and a high-accuracy `scipy.quad` reference), 
 **6.3 — Dataset.** `/lejepa_lite` targets **CIFAR-10** (free-Colab friendly, torchvision built-in) with a
 small CNN encoder. The reference demo used Imagenette + ViT-small, so this is not a benchmark-parity claim.
 
-**6.4 — Loss scope.** `/sigreg` returns the SIGReg statistic only; λ and the prediction loss live in
+**6.4 — Loss scope.** `/jepa_science` returns the SIGReg statistic only; λ and the prediction loss live in
 `/lejepa_lite`, keeping the primitive free of any LeJEPA dependency.
 
 **6.5 — Internal standardization.** SIGReg does **not** center/normalize embeddings internally; the test

@@ -1,7 +1,7 @@
 """Independent numpy oracle for the Epps-Pulley / SIGReg statistic.
 
 Deliberately written from the math (SPEC.md Sec. 3), with no shared code with the
-``sigreg`` package, so that agreement between the two is real evidence of
+``jepa_science`` package, so that agreement between the two is real evidence of
 correctness rather than a tautology. Used by the test suite.
 """
 from __future__ import annotations
