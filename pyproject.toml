@@ -33,7 +33,7 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/your-org/sigreg"
+Homepage = "https://github.com/gabsalvo/jepa_science"
 Paper = "https://arxiv.org/abs/2511.08544"
 "Reference implementation" = "https://github.com/rbalestr-lab/lejepa"
 

@@ -5,7 +5,7 @@ message: >-
 title: "sigreg: a standalone PyTorch implementation of SIGReg (LeJEPA)"
 type: software
 license: Apache-2.0
-repository-code: "https://github.com/your-org/sigreg"
+repository-code: "https://github.com/gabsalvo/jepa_science"
 abstract: >-
   A clean, standalone PyTorch implementation of Sketched Isotropic Gaussian
   Regularization (SIGReg) plus a minimal, annotated LeJEPA training demo on

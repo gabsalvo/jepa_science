@@ -60,7 +60,7 @@ pip install "sigreg[demo]"         # + torchvision & matplotlib for the CIFAR-10
 From source:
 
 ```bash
-git clone https://github.com/your-org/sigreg && cd sigreg
+git clone https://github.com/gabsalvo/jepa_science && cd jepa_science
 pip install -e ".[demo,dev]"
 ```
 
