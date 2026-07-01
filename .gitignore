@@ -10,3 +10,13 @@ data/
 *.png
 !docs/*.png
 .DS_Store
+
+# Secrets — never commit these
+.pypirc
+.env
+*.token
+*.pem
+*Recovery-Codes*
+*recovery-codes*
+*secret*
+*credentials*
